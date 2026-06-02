@@ -1,0 +1,14 @@
+br\com\trio\sistema\repository\InMemoryCrudRepository.class
+br\com\trio\sistema\service\ClienteValidationStrategy.class
+br\com\trio\sistema\service\FuncionarioValidationStrategy.class
+br\com\trio\sistema\service\ValidationStrategy.class
+br\com\trio\sistema\config\RepositoryFactory.class
+br\com\trio\sistema\model\Produto.class
+br\com\trio\sistema\model\Cliente.class
+br\com\trio\sistema\model\Entidade.class
+br\com\trio\sistema\model\Funcionario.class
+br\com\trio\sistema\service\CadastroService.class
+br\com\trio\sistema\SistemaCrudTrioApplication.class
+br\com\trio\sistema\repository\CrudRepository.class
+br\com\trio\sistema\config\ServiceConfig.class
+br\com\trio\sistema\service\ProdutoValidationStrategy.class
